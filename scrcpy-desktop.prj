@@ -62,9 +62,9 @@ toolversion=unknown
 
 [INFO]
 0=v5.0.1
-1=+ RPM packages: Mageia-10/Fedora
-2=+ DEB packages: Debian/Ubuntu
+1=+ RPM: Mageia-10/Fedora
+2=+ DEB: Debian/Ubuntu
 3=
 4=v5.0
-5=+ RPM packages: Mageia-10/Fedora
-6=+ DEB packages: Debian/Ubuntu
+5=+ RPM: Mageia-10/Fedora
+6=+ DEB: Debian/Ubuntu
