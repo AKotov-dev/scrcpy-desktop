@@ -2,7 +2,7 @@
 name=scrcpy-desktop
 
 [VERSION]
-version=5.0
+version=5.0.1
 
 [RELEASE]
 release=0.mrx10
@@ -61,6 +61,10 @@ devtool=Shell
 toolversion=unknown
 
 [INFO]
-0=v5.0
+0=v5.0.1
 1=+ RPM packages: Mageia-10/Fedora
 2=+ DEB packages: Debian/Ubuntu
+3=
+4=v5.0
+5=+ RPM packages: Mageia-10/Fedora
+6=+ DEB packages: Debian/Ubuntu
