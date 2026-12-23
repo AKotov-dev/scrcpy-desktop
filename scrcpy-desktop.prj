@@ -2,7 +2,7 @@
 name=scrcpy-desktop
 
 [VERSION]
-version=5.1
+version=5.2
 
 [RELEASE]
 release=0.mrx10
@@ -46,7 +46,6 @@ deb=1
 0=/usr/share/pixmaps/scrcpy.png
 1=/usr/share/applications/scrcpy.desktop
 2=/opt/scrcpy/
-3=/usr/share/doc/scrcpy-desktop/
 
 [URL32]
 url32=https://github.com/genymobile/scrcpy
